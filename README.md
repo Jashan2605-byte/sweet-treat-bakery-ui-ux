@@ -45,7 +45,7 @@ The complete four-page case study is available here:
 
 ## Figma Prototype
 
-[View Sweet Treats Bakery Prototype](https://www.figma.com/proto/3yhI101IPAleQ4wCuXia2z/sweet-treat-bakery---ui-design?node-id=38-188&t=11F62uPWlBoUUVY2-1&scaling=min-zoom&content-scaling=fixed&page-id=38%3A187)
+[View Interactive Sweet Treats Bakery Website](https://www.figma.com/proto/3yhI101IPAleQ4wCuXia2z/sweet-treat-bakery---ui-design?node-id=1-37&t=pFKuzZJ4tVzRDiiI-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A37&show-proto-sidebar=1)
 
 ## Project Status
 
