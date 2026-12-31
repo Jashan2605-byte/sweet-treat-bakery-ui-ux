@@ -43,10 +43,12 @@ The complete four-page case study is available here:
 - [Case Study – Page 3](Case-study/case-study%20page-3.pdf)
 - [Case Study – Page 4](Case-study/case-study%20page-4.pdf)
 
-## Figma Prototype
+### Figma Prototypes
 
-[View Interactive Sweet Treats Bakery Website](https://www.figma.com/proto/3yhI101IPAleQ4wCuXia2z/sweet-treat-bakery---ui-design?node-id=1-37&t=pFKuzZJ4tVzRDiiI-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A37&show-proto-sidebar=1)
-
+- [View Desktop Prototype](https://www.figma.com/proto/3yhI101IPAleQ4wCuXia2z/sweet-treat-bakery---ui-design?node-id=1-37&t=pFKuzZJ4tVzRDiiI-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A37&show-proto-sidebar=1)
+  
+- [View Mobile Prototype](https://www.figma.com/proto/3yhI101IPAleQ4wCuXia2z/sweet-treat-bakery---ui-design?node-id=12-175&t=pFKuzZJ4tVzRDiiI-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=12%3A175&show-proto-sidebar=1)
+  
 ## Project Status
 
 Design and interactive prototype completed.
