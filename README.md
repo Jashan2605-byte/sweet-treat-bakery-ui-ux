@@ -4,7 +4,7 @@ A responsive bakery website UI/UX design created in Figma for desktop and mobile
 
 ## Project Overview
 
-Sweet Treats Bakery is a bakery website design concept that allows customers to explore bakery products, view product details and interact with a simple shopping experience.
+Sweet Treat Bakery is a bakery website design concept that allows customers to explore bakery products, view product details and interact with a simple shopping experience.
 
 ## Tools Used
 - Figma
